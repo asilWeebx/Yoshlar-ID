@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Yoshlar ID — national youth digital ecosystem for Uzbekistan. Identity, opportunities, career, and more."
+      content="Yoshlar ID — Oʻzbekiston yoshlari uchun milliy raqamli ekotizim: shaxs, imkoniyatlar, karera va boshqalar."
     />
-    <title>Yoshlar ID · National Youth Digital Ecosystem</title>
+    <title>Yoshlar ID · Yoshlar uchun milliy raqamli ekotizim</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -25,72 +25,77 @@
           <span class="logo__mark" aria-hidden="true">Y</span>
           <span class="logo__text">Yoshlar ID</span>
         </a>
-        <nav class="nav" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#why-us">Why us</a>
-          <a href="#how-it-works">How it works</a>
-          <a href="#trust">Trust</a>
-          <a href="#structure">Platform</a>
-          <a href="#faq">FAQ</a>
-          <a href="#download" class="nav__cta">Get the app</a>
+        <nav class="nav" aria-label="Asosiy navigatsiya">
+          <a href="#about" data-i18n="navAbout">Biz haqimizda</a>
+          <a href="#why-us" data-i18n="navWhy">Nima uchun biz</a>
+          <a href="#how-it-works" data-i18n="navHow">Qanday ishlaydi</a>
+          <a href="#trust" data-i18n="navTrust">Ishonch</a>
+          <a href="#structure" data-i18n="navPlatform">Platforma</a>
+          <a href="#faq" data-i18n="navFaq">Savol-javob</a>
+          <a href="#download" class="nav__cta" data-i18n="navGetApp">Ilovani yuklash</a>
         </nav>
+        <div class="lang-switch" role="group" aria-label="Tilni tanlash">
+          <button type="button" class="lang-switch__btn is-active" data-set-lang="uz" aria-pressed="true">
+            UZ
+          </button>
+          <button type="button" class="lang-switch__btn" data-set-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-switch__btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
         <button
           type="button"
           class="menu-toggle"
           aria-expanded="false"
           aria-controls="mobile-nav"
-          aria-label="Open menu"
+          aria-label="Menyuni ochish"
         >
           <span></span><span></span><span></span>
         </button>
       </div>
       <div id="mobile-nav" class="mobile-nav" hidden>
-        <a href="#about">About</a>
-        <a href="#why-us">Why us</a>
-        <a href="#how-it-works">How it works</a>
-        <a href="#trust">Trust &amp; security</a>
-        <a href="#structure">Platform structure</a>
-        <a href="#faq">FAQ</a>
-        <a href="#download">Get the app</a>
+        <a href="#about" data-i18n="navAbout">Biz haqimizda</a>
+        <a href="#why-us" data-i18n="navWhy">Nima uchun biz</a>
+        <a href="#how-it-works" data-i18n="navHow">Qanday ishlaydi</a>
+        <a href="#trust" data-i18n="navTrustMobile">Ishonch va xavfsizlik</a>
+        <a href="#structure" data-i18n="navPlatformMobile">Platforma tuzilmasi</a>
+        <a href="#faq" data-i18n="navFaq">Savol-javob</a>
+        <a href="#download" data-i18n="navGetApp">Ilovani yuklash</a>
       </div>
     </header>
 
     <main>
       <section class="hero" id="top">
         <div class="hero__content">
-          <p class="eyebrow">Uzbekistan · GovTech · Ages 14–35</p>
+          <p class="eyebrow" data-i18n="heroEyebrow">Oʻzbekiston · Davlat raqami · 14–35 yosh</p>
           <h1 class="hero__title">
-            One national ecosystem
-            <span class="hero__title-accent">for young Uzbekistan.</span>
+            <span data-i18n="heroTitle1">Yoshlar uchun yagona</span>
+            <span class="hero__title-accent" data-i18n="heroTitle2">milliy ekotizim.</span>
           </h1>
-          <p class="hero__lead">
-            Yoshlar ID is the planned digital layer for youth identity, learning,
-            careers, startups, and civic life — designed to scale for millions,
-            mobile-first, and trustworthy by design.
+          <p class="hero__lead" data-i18n="heroLead">
+            Yoshlar ID — yoshlar shaxsi, taʼlim, karera, startaplar va jamiyat hayoti uchun rejalashtirilgan raqamli qatlam. U millionlarga moʻljallangan, avvalo mobil va ishonchli foydalanish uchun yaratiladi.
           </p>
           <div class="hero__actions">
-            <a href="#structure" class="btn btn--primary">Explore the structure</a>
-            <a href="#download" class="btn btn--ghost">Download apps</a>
+            <a href="#structure" class="btn btn--primary" data-i18n="heroCta1">Tuzilmani koʻrish</a>
+            <a href="#download" class="btn btn--ghost" data-i18n="heroCta2">Ilovalarni yuklash</a>
           </div>
           <ul class="hero__pills" role="list">
-            <li>Digital youth card &amp; QR</li>
-            <li>Opportunities &amp; programs</li>
-            <li>Web + mobile</li>
+            <li data-i18n="heroPill1">Raqamli yoshlar kartasi va QR</li>
+            <li data-i18n="heroPill2">Imkoniyatlar va dasturlar</li>
+            <li data-i18n="heroPill3">Veb + mobil</li>
           </ul>
         </div>
         <div class="hero__visual" aria-hidden="true">
           <div class="id-preview">
             <div class="id-preview__shine"></div>
             <div class="id-preview__header">
-              <span class="id-preview__badge">Verified</span>
+              <span class="id-preview__badge" data-i18n="idVerified">Tasdiqlangan</span>
               <span class="id-preview__qr"></span>
             </div>
-            <p class="id-preview__label">Digital Yoshlar ID</p>
-            <p class="id-preview__name">Youth Member</p>
+            <p class="id-preview__label" data-i18n="idCardLabel">Raqamli Yoshlar ID</p>
+            <p class="id-preview__name" data-i18n="idMemberName">Yosh aʼzosi</p>
             <ul class="id-preview__meta">
-              <li><span>Age</span> · · ·</li>
-              <li><span>Education</span> · · ·</li>
-              <li><span>Skills</span> · · ·</li>
+              <li><span data-i18n="idAgeLabel">Yosh</span> · · ·</li>
+              <li><span data-i18n="idEduLabel">Taʼlim</span> · · ·</li>
+              <li><span data-i18n="idSkillsLabel">Koʻnikmalar</span> · · ·</li>
             </ul>
           </div>
         </div>
@@ -98,34 +103,28 @@
 
       <section id="about" class="section section--about">
         <div class="section__header">
-          <h2>About the ecosystem</h2>
-          <p class="section__intro">
-            A government-grade digital platform vision — clear information
-            architecture, accessible UI, and room to grow — inspired by modern
-            GovTech, professional networks, and learning platforms.
+          <h2 data-i18n="aboutHeading">Ekotizim haqida</h2>
+          <p class="section__intro" data-i18n="aboutIntro">
+            Zamonaviy davlat raqami, professional tarmoqlar va taʼlim platformalari gʻoyasidagi aniq axborot tuzilmasi — ochiq interfeys va kengayish imkoniyati bilan.
           </p>
         </div>
         <div class="about-grid">
           <article class="card card--about">
-            <h3>Who it serves</h3>
-            <p>
-              Young people across Uzbekistan (14–35), plus schools, employers,
-              programs, and public institutions that work with youth.
+            <h3 data-i18n="aboutWhoTitle">Kimlar uchun</h3>
+            <p data-i18n="aboutWhoText">
+              Oʻzbekiston boʻylab 14–35 yoshdagi yoshlar, maktablar, ish beruvchilar, dasturlar va yoshlar bilan ishlaydigan davlat muassasalari.
             </p>
           </article>
           <article class="card card--about">
-            <h3>What it aims to solve</h3>
-            <p>
-              Trusted identity, discovery of real opportunities, skills and
-              career pathways, startup support, events, volunteering — in one
-              coherent ecosystem.
+            <h3 data-i18n="aboutSolveTitle">Nima muammoni hal qiladi</h3>
+            <p data-i18n="aboutSolveText">
+              Ishonchli shaxs, haqiqiy imkoniyatlarni topish, koʻnikma va karera yoʻllari, startaplar, tadbirlar va volontyorlik — bitta bogʻlangan ekotizimda.
             </p>
           </article>
           <article class="card card--about">
-            <h3>How it’s built</h3>
-            <p>
-              White, minimal surfaces; blue, turquoise, and light green accents;
-              strong typography; scalable modules — web and mobile together.
+            <h3 data-i18n="aboutBuiltTitle">Qanday quriladi</h3>
+            <p data-i18n="aboutBuiltText">
+              Oq, minimal yuzalar; koʻk, firuza va och yashil urgʻular; aniq tipografiya; modulli tuzilma — veb va mobil birga.
             </p>
           </article>
         </div>
@@ -133,53 +132,46 @@
 
       <section id="why-us" class="section section--why">
         <div class="section__header section__header--wide">
-          <h2>Why Yoshlar ID</h2>
-          <p class="section__intro">
-            Clear reasons the ecosystem matters for youth, institutions, and the
-            country — not another siloed app, but one connected national layer.
+          <h2 data-i18n="whyHeading">Nima uchun Yoshlar ID</h2>
+          <p class="section__intro" data-i18n="whyIntro">
+            Ekotizim yoshlar, tashkilotlar va mamlakat uchun muhimligi — alohida ilova emas, balki yagona milliy qatlam.
           </p>
         </div>
         <div class="why-grid">
           <article class="why-card">
-            <h3 class="why-card__title">One verified identity</h3>
-            <p class="why-card__text">
-              A single digital youth profile and card reduces repeated paperwork
-              and helps programs trust who they are serving.
+            <h3 class="why-card__title" data-i18n="why1Title">Bitta tasdiqlangan shaxs</h3>
+            <p class="why-card__text" data-i18n="why1Text">
+              Yagona raqamli yoshlar profili va kartasi qayta-qayta hujjatlarni kamaytiradi va dasturlarga kimga xizmat qilayotganini ishonch bilan koʻrsatadi.
             </p>
           </article>
           <article class="why-card">
-            <h3 class="why-card__title">Everything in one place</h3>
-            <p class="why-card__text">
-              Jobs, grants, learning, events, volunteering, and startups — linked
-              to your profile instead of scattered across many websites.
+            <h3 class="why-card__title" data-i18n="why2Title">Hammasi bir joyda</h3>
+            <p class="why-card__text" data-i18n="why2Text">
+              Ish, grantlar, taʼlim, tadbirlar, volontyorlik va startaplar — profil bilan bogʻlangan; saytlar boʻylab tarqalib ketmaydi.
             </p>
           </article>
           <article class="why-card">
-            <h3 class="why-card__title">Built for scale</h3>
-            <p class="why-card__text">
-              Mobile-first UX and a modular platform designed to support
-              millions of users as participation grows.
+            <h3 class="why-card__title" data-i18n="why3Title">Kengaytirish uchun</h3>
+            <p class="why-card__text" data-i18n="why3Text">
+              Avvalo mobil UX va modulli platforma ishtirok oʻsishi bilan millionlab foydalanuvchilarni qoʻllab-quvvatlash uchun moʻljallangan.
             </p>
           </article>
           <article class="why-card">
-            <h3 class="why-card__title">Smarter guidance</h3>
-            <p class="why-card__text">
-              Recommendations and career tools help young people discover the
-              next right step — education, work, or entrepreneurship.
+            <h3 class="why-card__title" data-i18n="why4Title">Aqlli yoʻl-yoʻriq</h3>
+            <p class="why-card__text" data-i18n="why4Text">
+              Tavsiyalar va karyera vositalari keyingi qadamni topishga yordam beradi — taʼlim, ish yoki tadbirkorlik.
             </p>
           </article>
           <article class="why-card">
-            <h3 class="why-card__title">Public-good aligned</h3>
-            <p class="why-card__text">
-              Structured for transparency: government and partners can see
-              aggregate impact while protecting personal data.
+            <h3 class="why-card__title" data-i18n="why5Title">Jamiyat foydasiga</h3>
+            <p class="why-card__text" data-i18n="why5Text">
+              Shaffoflik uchun tuzilgan: davlat va hamkorlar umumiy taʼsirni koʻradi, shaxsiy maʼlumotlar himoyalangan.
             </p>
           </article>
           <article class="why-card">
-            <h3 class="why-card__title">Youth-first design</h3>
-            <p class="why-card__text">
-              Interfaces and language aimed at ages 14–35 — fast, clear, and
-              respectful of how young people actually use technology.
+            <h3 class="why-card__title" data-i18n="why6Title">Yoshlar uchun dizayn</h3>
+            <p class="why-card__text" data-i18n="why6Text">
+              14–35 yosh uchun interfeys va til — tez, aniq va yoshlar texnologiyadan foydalanishiga hurmat bilan.
             </p>
           </article>
         </div>
@@ -187,50 +179,45 @@
 
       <section id="how-it-works" class="section section--steps">
         <div class="section__header section__header--wide">
-          <h2>How it works</h2>
-          <p class="section__intro">
-            Four simple stages — from first visit to active participation in the
-            ecosystem.
+          <h2 data-i18n="howHeading">Qanday ishlaydi</h2>
+          <p class="section__intro" data-i18n="howIntro">
+            Toʻrt oddiy bosqich — birinchi tashrifdan faol ishtirokgacha.
           </p>
         </div>
-        <ol class="steps" aria-label="How Yoshlar ID works">
+        <ol class="steps" aria-label="Yoshlar ID qanday ishlaydi" data-i18n-aria="howStepsAria">
           <li class="steps__item">
             <span class="steps__num">1</span>
             <div class="steps__body">
-              <h3>Download &amp; register</h3>
-              <p>
-                Install the app or open the web platform, create an account, and
-                start your Yoshlar ID profile.
+              <h3 data-i18n="step1Title">Yuklash va roʻyxatdan oʻtish</h3>
+              <p data-i18n="step1Text">
+                Ilovani oʻrnating yoki veb-platformani oching, akkaunt yarating va Yoshlar ID profilingizni boshlang.
               </p>
             </div>
           </li>
           <li class="steps__item">
             <span class="steps__num">2</span>
             <div class="steps__body">
-              <h3>Verify your identity</h3>
-              <p>
-                Complete verification steps so your Digital Youth Card and QR ID
-                are trusted by programs and employers.
+              <h3 data-i18n="step2Title">Shaxsingizni tasdiqlang</h3>
+              <p data-i18n="step2Text">
+                Tasdiqlash bosqichlarini yakunlang — Raqamli yoshlar kartangiz va QR ID dastur va ish beruvchilar uchun ishonchli boʻladi.
               </p>
             </div>
           </li>
           <li class="steps__item">
             <span class="steps__num">3</span>
             <div class="steps__body">
-              <h3>Build your profile</h3>
-              <p>
-                Add education, skills, and achievements — your profile powers
-                applications, recommendations, and opportunities.
+              <h3 data-i18n="step3Title">Profilingizni toʻldiring</h3>
+              <p data-i18n="step3Text">
+                Taʼlim, koʻnikmalar va yutuqlarni qoʻshing — profil arizalar, tavsiyalar va imkoniyatlarni taʼminlaydi.
               </p>
             </div>
           </li>
           <li class="steps__item">
             <span class="steps__num">4</span>
             <div class="steps__body">
-              <h3>Explore &amp; apply</h3>
-              <p>
-                Use the dashboard and marketplace to find programs, events,
-                jobs, and startup support — then apply in a few taps.
+              <h3 data-i18n="step4Title">Toping va ariza bering</h3>
+              <p data-i18n="step4Text">
+                Boshqaruv paneli va bozor orqali dasturlar, tadbirlar, ishlar va startap qoʻllab-quvvatlashini toping — bir necha bosishda ariza bering.
               </p>
             </div>
           </li>
@@ -239,39 +226,34 @@
 
       <section id="trust" class="section section--trust">
         <div class="section__header section__header--wide">
-          <h2>Trust &amp; security</h2>
-          <p class="section__intro">
-            Yoshlar ID is designed to earn confidence — for users, families, and
-            institutions — with privacy and safety in mind.
+          <h2 data-i18n="trustHeading">Ishonch va xavfsizlik</h2>
+          <p class="section__intro" data-i18n="trustIntro">
+            Yoshlar ID foydalanuvchilar, oilalar va tashkilotlar ishonchini qoʻlga kiritish uchun — maxfiylik va xavfsizlikni hisobga olgan holda loyihalanadi.
           </p>
         </div>
         <div class="trust-grid">
           <article class="trust-card">
-            <h3>Data protection</h3>
-            <p>
-              Personal information is handled according to strong security
-              practices; only what is needed is shared for each service.
+            <h3 data-i18n="trust1Title">Maʼlumotlarni himoya qilish</h3>
+            <p data-i18n="trust1Text">
+              Shaxsiy maʼlumotlar kuchli xavfsizlik amaliyotlari boʻyicha qayta ishlanadi; har bir xizmat uchun faqat kerakli ulashiladi.
             </p>
           </article>
           <article class="trust-card">
-            <h3>Verified identity</h3>
-            <p>
-              Identity checks help reduce fraud and make sure opportunities reach
-              real young people.
+            <h3 data-i18n="trust2Title">Tasdiqlangan shaxs</h3>
+            <p data-i18n="trust2Text">
+              Shaxs tekshiruvlari firibgarlikni kamaytiradi va imkoniyatlar haqiqiy yoshlarga yetishini taʼminlaydi.
             </p>
           </article>
           <article class="trust-card">
-            <h3>Transparent flows</h3>
-            <p>
-              Users see what they are applying for, who receives their data, and
-              what happens at each step.
+            <h3 data-i18n="trust3Title">Ochiq jarayonlar</h3>
+            <p data-i18n="trust3Text">
+              Foydalanuvchilar nimaga ariza berayotganini, kim maʼlumot olayotganini va har bir bosqichda nima boʻlishini koʻradi.
             </p>
           </article>
           <article class="trust-card">
-            <h3>Moderation &amp; support</h3>
-            <p>
-              Admin tools and policies support fair use, reporting, and platform
-              quality as the ecosystem grows.
+            <h3 data-i18n="trust4Title">Moderatsiya va qoʻllab-quvvatlash</h3>
+            <p data-i18n="trust4Text">
+              Admin vositalari va siyosatlar adolatli foydalanish, shikoyatlar va platforma sifati uchun ekotizim oʻsishi bilan birga.
             </p>
           </article>
         </div>
@@ -279,124 +261,122 @@
 
       <section id="structure" class="section section--structure">
         <div class="section__header section__header--wide">
-          <h2>Platform structure</h2>
-          <p class="section__intro">
-            Below is the <strong>product map</strong> for Yoshlar ID — the main
-            modules and what each one contains. This landing page describes the
-            vision; the live product will implement these areas step by step.
+          <h2 data-i18n="structHeading">Platforma tuzilmasi</h2>
+          <p class="section__intro" data-i18n-html="structIntroHtml">
+            Quyida <strong>Yoshlar ID mahsulot xaritasi</strong> — asosiy modullar va har birining tarkibi. Ushbu sahifa viziyani tushuntiradi; jonli mahsulot ushbu yoʻnalishlarni bosqichma-bosqich joriy qiladi.
           </p>
         </div>
 
         <div class="structure-grid">
           <article class="module-card">
             <span class="module-card__num">01</span>
-            <h3 class="module-card__title">Registration &amp; digital identity</h3>
+            <h3 class="module-card__title" data-i18n="m1t">Roʻyxatdan oʻtish va raqamli shaxs</h3>
             <ul class="module-card__list">
-              <li>Sign-up, identity verification, Yoshlar ID creation</li>
-              <li>Digital Youth Card — passport-style card UI</li>
-              <li>QR code ID, profile verification, skill profile</li>
-              <li>Card fields: name, age, education, skills, achievements</li>
+              <li data-i18n="m1i1">Roʻyxatdan oʻtish, shaxsni tasdiqlash, Yoshlar ID yaratish</li>
+              <li data-i18n="m1i2">Raqamli yoshlar kartasi — pasport uslubidagi karta interfeysi</li>
+              <li data-i18n="m1i3">QR kod ID, profil tasdiqlash, koʻnikma profili</li>
+              <li data-i18n="m1i4">Karta maydonlari: ism, yosh, taʼlim, koʻnikmalar, yutuqlar</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">02</span>
-            <h3 class="module-card__title">Personal dashboard</h3>
+            <h3 class="module-card__title" data-i18n="m2t">Shaxsiy boshqaruv paneli</h3>
             <ul class="module-card__list">
-              <li>Yoshlar ID card snapshot, opportunities feed</li>
-              <li>Recommended programs (AI), achievements, activity stats</li>
-              <li>Upcoming events, gamification progress</li>
+              <li data-i18n="m2i1">Yoshlar ID kartasi, imkoniyatlar lentasi</li>
+              <li data-i18n="m2i2">Tavsiya etilgan dasturlar (AI), yutuqlar, faollik statistikasi</li>
+              <li data-i18n="m2i3">Kelgusi tadbirlar, gamifikatsiya jarayoni</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">03</span>
-            <h3 class="module-card__title">Opportunities marketplace</h3>
+            <h3 class="module-card__title" data-i18n="m3t">Imkoniyatlar bozori</h3>
             <ul class="module-card__list">
-              <li>Education, internships, jobs, grants, startups, volunteer, competitions</li>
-              <li>Filters, search, AI recommendations, quick apply</li>
-              <li>Cards: organization, deadline, requirements, rewards</li>
+              <li data-i18n="m3i1">Taʼlim, amaliyot, ish, grantlar, startaplar, volontyorlik, tanlovlar</li>
+              <li data-i18n="m3i2">Filtrlar, qidiruv, AI tavsiyalari, tez ariza</li>
+              <li data-i18n="m3i3">Kartalar: tashkilot, muddat, talablar, mukofotlar</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">04</span>
-            <h3 class="module-card__title">Career development center</h3>
+            <h3 class="module-card__title" data-i18n="m4t">Karyera rivojlanish markazi</h3>
             <ul class="module-card__list">
-              <li>Skill assessments, career paths, learning programs</li>
-              <li>Integration with online education platforms</li>
-              <li>AI Career Advisor (chat assistant)</li>
+              <li data-i18n="m4i1">Koʻnikma baholash, karyera yoʻllari, oʻquv dasturlari</li>
+              <li data-i18n="m4i2">Onlayn taʼlim platformalari bilan integratsiya</li>
+              <li data-i18n="m4i3">AI karyera maslahatchisi (chat yordamchisi)</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">05</span>
-            <h3 class="module-card__title">Startup &amp; innovation hub</h3>
+            <h3 class="module-card__title" data-i18n="m5t">Startap va innovatsiya markazi</h3>
             <ul class="module-card__list">
-              <li>Accelerators, investment, competitions, mentors, pitch submission</li>
-              <li>Startup profile cards</li>
+              <li data-i18n="m5i1">Akseleratorlar, investitsiya, tanlovlar, mentorlar, pitch yuborish</li>
+              <li data-i18n="m5i2">Startap profil kartalari</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">06</span>
-            <h3 class="module-card__title">Events platform</h3>
+            <h3 class="module-card__title" data-i18n="m6t">Tadbirlar platformasi</h3>
             <ul class="module-card__list">
-              <li>Browse youth events, forums, hackathons, conferences</li>
-              <li>Cards: date, location, speakers, registration</li>
+              <li data-i18n="m6i1">Yoshlar tadbirlari, forumlar, hackathonlar, konferensiyalarni koʻrish</li>
+              <li data-i18n="m6i2">Kartalar: sana, joy, maʼruzachilar, roʻyxatdan oʻtish</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">07</span>
-            <h3 class="module-card__title">Volunteer network</h3>
+            <h3 class="module-card__title" data-i18n="m7t">Volontyor tarmogʻi</h3>
             <ul class="module-card__list">
-              <li>Impact projects, volunteering events, leaderboard</li>
-              <li>Volunteer points and recognition</li>
+              <li data-i18n="m7i1">Ijtimoiy taʼsir loyihalari, volontyor tadbirlari, reyting</li>
+              <li data-i18n="m7i2">Volontyor ballari va tan olinishi</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">08</span>
-            <h3 class="module-card__title">Gamification</h3>
+            <h3 class="module-card__title" data-i18n="m8t">Gamifikatsiya</h3>
             <ul class="module-card__list">
-              <li>Badges: Active Youth, Startup Leader, Volunteer Hero, Innovation Creator</li>
-              <li>User ranking and progress</li>
+              <li data-i18n="m8i1">Nishonlar: Faol yosh, Startap yetakchisi, Volontyor qahramoni, Innovator</li>
+              <li data-i18n="m8i2">Foydalanuvchi reytingi va jarayon</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">09</span>
-            <h3 class="module-card__title">AI smart recommendations</h3>
+            <h3 class="module-card__title" data-i18n="m9t">AI aqlli tavsiyalar</h3>
             <ul class="module-card__list">
-              <li>Internships, grants, career paths, startup programs</li>
-              <li>Surfaces inside the dashboard experience</li>
+              <li data-i18n="m9i1">Amaliyotlar, grantlar, karyera yoʻllari, startap dasturlari</li>
+              <li data-i18n="m9i2">Boshqaruv paneli tajribasida koʻrsatiladi</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">10</span>
-            <h3 class="module-card__title">Notifications center</h3>
+            <h3 class="module-card__title" data-i18n="m10t">Bildirishnomalar markazi</h3>
             <ul class="module-card__list">
-              <li>Program deadlines, event reminders, application updates</li>
+              <li data-i18n="m10i1">Dastur muddatlari, tadbir eslatmalari, ariza yangilanishlari</li>
             </ul>
           </article>
 
           <article class="module-card">
             <span class="module-card__num">11</span>
-            <h3 class="module-card__title">Mobile &amp; web</h3>
+            <h3 class="module-card__title" data-i18n="m11t">Mobil va veb</h3>
             <ul class="module-card__list">
-              <li>Mobile app: ID card, opportunity search, events, notifications</li>
-              <li>Full web platform for deeper workflows</li>
+              <li data-i18n="m11i1">Mobil ilova: ID karta, imkoniyat qidiruv, tadbirlar, bildirishnomalar</li>
+              <li data-i18n="m11i2">Chuqurroq jarayonlar uchun toʻliq veb-platforma</li>
             </ul>
           </article>
 
           <article class="module-card module-card--admin">
             <span class="module-card__num">12</span>
-            <h3 class="module-card__title">Admin · government dashboard</h3>
+            <h3 class="module-card__title" data-i18n="m12t">Admin · davlat boshqaruv paneli</h3>
             <ul class="module-card__list">
-              <li>User &amp; program management, moderation</li>
-              <li>Analytics: youth employment, participation, startup activity</li>
+              <li data-i18n="m12i1">Foydalanuvchi va dastur boshqaruvi, moderatsiya</li>
+              <li data-i18n="m12i2">Analitika: yoshlar bandligi, ishtirok, startap faolligi</li>
             </ul>
           </article>
         </div>
@@ -404,52 +384,40 @@
 
       <section id="faq" class="section section--faq">
         <div class="section__header section__header--wide">
-          <h2>Frequently asked questions</h2>
-          <p class="section__intro">
-            Short answers to common questions. Details may change as the official
-            product and policies are finalized.
+          <h2 data-i18n="faqHeading">Tez-tez beriladigan savollar</h2>
+          <p class="section__intro" data-i18n="faqIntro">
+            Umumiy savollarga qisqa javoblar. Rasmiy mahsulot va siyosatlar yakunlangach, tafsilotlar oʻzgarshi mumkin.
           </p>
         </div>
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-item__q">Who can use Yoshlar ID?</summary>
-            <p class="faq-item__a">
-              The platform is intended for young people aged roughly 14–35 in
-              Uzbekistan, plus authorized partners (schools, employers, program
-              operators, and government) who offer services through the
-              ecosystem.
+            <summary class="faq-item__q" data-i18n="faq1q">Yoshlar IDdan kim foydalanishi mumkin?</summary>
+            <p class="faq-item__a" data-i18n="faq1a">
+              Platforma taxminan 14–35 yoshdagi Oʻzbekiston yoshlari hamda xizmatlarni ekotizim orqali taklif qiluvchi vakolatli hamkorlar (maktablar, ish beruvchilar, dastur operatorlari va davlat) uchun moʻljallangan.
             </p>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">Is Yoshlar ID free?</summary>
-            <p class="faq-item__a">
-              The core youth account and identity experience is planned as a
-              public digital service. Specific paid programs or third-party
-              services will always be labeled clearly.
+            <summary class="faq-item__q" data-i18n="faq2q">Yoshlar ID bepulmi?</summary>
+            <p class="faq-item__a" data-i18n="faq2a">
+              Asosiy yoshlar akkaunti va shaxs tajribasi davlat raqamli xizmat sifatida rejalashtirilgan. Pullik dasturlar yoki uchinchi tomon xizmatlari aniq belgilanadi.
             </p>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">What is the Digital Youth Card?</summary>
-            <p class="faq-item__a">
-              A digital card in the app (and on the web) that represents your
-              verified Yoshlar ID — similar in spirit to a modern digital pass,
-              with QR code for quick checks where supported.
+            <summary class="faq-item__q" data-i18n="faq3q">Raqamli yoshlar kartasi nima?</summary>
+            <p class="faq-item__a" data-i18n="faq3a">
+              Ilova (va veb) ichidagi tasdiqlangan Yoshlar IDingizni ifodalovchi raqamli karta — zamonaviy raqamli propuska uslubida, qoʻllab-quvvatlanadigan joylarda tez tekshiruv uchun QR kod bilan.
             </p>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">Do I need both the app and the website?</summary>
-            <p class="faq-item__a">
-              No. The app is best for your ID, notifications, and quick actions;
-              the web platform supports deeper forms and admin-style workflows.
-              Use what fits your situation.
+            <summary class="faq-item__q" data-i18n="faq4q">Ilova va sayt ikkalasiga ham ehtiyoj bormi?</summary>
+            <p class="faq-item__a" data-i18n="faq4a">
+              Yoʻq. ID, bildirishnomalar va tez harakatlar uchun ilova qulayroq; veb-platforma chuqurroq formalar va admin uslubidagi jarayonlarni qoʻllab-quvvatlaydi. Vaziyatingizga mosini tanlang.
             </p>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">How are opportunities chosen or ranked?</summary>
-            <p class="faq-item__a">
-              Listings come from partner organizations; AI recommendations are
-              designed to match your profile and goals, not to hide official
-              options — filters and search stay available.
+            <summary class="faq-item__q" data-i18n="faq5q">Imkoniyatlar qanday tanlanadi yoki tartiblanadi?</summary>
+            <p class="faq-item__a" data-i18n="faq5a">
+              Roʻyxatlar hamkor tashkilotlardan keladi; AI tavsiyalari profilingiz va maqsadlaringizga moslash uchun moʻljallangan, rasmiy variantlarni yashirmaydi — filtrlar va qidiruv ochiq qoladi.
             </p>
           </details>
         </div>
@@ -458,10 +426,9 @@
       <section id="download" class="section section--download">
         <div class="download-panel">
           <div class="download-panel__text">
-            <h2>Get Yoshlar ID</h2>
-            <p>
-              Same ecosystem on phone and desktop. Replace the links below with
-              your real store URLs when the apps are published.
+            <h2 data-i18n="dlHeading">Yoshlar IDni oling</h2>
+            <p data-i18n="dlText">
+              Telefon va kompyuterda bir xil ekotizim. Ilovalar chop etilgach, quyidagi havolalarni haqiqiy doʻkon manzillaringiz bilan almashtiring.
             </p>
           </div>
           <div class="store-badges">
@@ -479,8 +446,8 @@
                 </svg>
               </span>
               <span class="store-badge__text">
-                <span class="store-badge__small">Download on the</span>
-                <span class="store-badge__large">App Store</span>
+                <span class="store-badge__small" data-i18n="storeAppleSub">Yuklab olish</span>
+                <span class="store-badge__large" data-i18n="storeAppleName">App Store</span>
               </span>
             </a>
             <a
@@ -498,8 +465,8 @@
                 </svg>
               </span>
               <span class="store-badge__text">
-                <span class="store-badge__small">GET IT ON</span>
-                <span class="store-badge__large">Google Play</span>
+                <span class="store-badge__small" data-i18n="storeGoogleSub">OLISH</span>
+                <span class="store-badge__large" data-i18n="storeGoogleName">Google Play</span>
               </span>
             </a>
           </div>
@@ -514,20 +481,23 @@
             <span class="logo__mark" aria-hidden="true">Y</span>
             <span class="logo__text">Yoshlar ID</span>
           </span>
-          <p class="footer__copy">© <span id="year"></span> Yoshlar ID. All rights reserved.</p>
+          <p class="footer__copy">
+            © <span id="year"></span><span data-i18n="footerRest"> Yoshlar ID. Barcha huquqlar himoyalangan.</span>
+          </p>
         </div>
-        <nav class="footer__nav" aria-label="Footer">
-          <a href="#about">About</a>
-          <a href="#why-us">Why us</a>
-          <a href="#how-it-works">How it works</a>
-          <a href="#trust">Trust</a>
-          <a href="#structure">Platform</a>
-          <a href="#faq">FAQ</a>
-          <a href="#download">Get the app</a>
+        <nav class="footer__nav" aria-label="Pastki navigatsiya">
+          <a href="#about" data-i18n="navAbout">Biz haqimizda</a>
+          <a href="#why-us" data-i18n="navWhy">Nima uchun biz</a>
+          <a href="#how-it-works" data-i18n="navHow">Qanday ishlaydi</a>
+          <a href="#trust" data-i18n="navTrust">Ishonch</a>
+          <a href="#structure" data-i18n="navPlatform">Platforma</a>
+          <a href="#faq" data-i18n="navFaq">Savol-javob</a>
+          <a href="#download" data-i18n="navGetApp">Ilovani yuklash</a>
         </nav>
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="i18n.js" defer></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
